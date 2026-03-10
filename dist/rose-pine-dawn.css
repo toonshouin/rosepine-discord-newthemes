@@ -37,7 +37,7 @@ CONFIGURATION 📝‼️
 
 
 /* Main Background */
-.content_c48ade {
+.content__5e434 {
     background-color: var(--overlay) !important;
 }
 
@@ -187,7 +187,7 @@ CONFIGURATION 📝‼️
 }
 
 /* Main BG */
-.guilds_c48ade {
+.guilds__5e434 {
     background-color: transparent !important;
     border-color: var(--iris) !important;
 }
@@ -245,7 +245,7 @@ CONFIGURATION 📝‼️
 
 /* ---------------------------- Channel List ---------------------------- */
 
-.sidebarList_c48ade.sidebarListRounded_c48ade {
+.sidebarList__5e434.sidebarListRounded__5e434 {
     background-color: var(--surface) !important;
 }
 .sidebarResizeHandle__5e434 {
@@ -270,7 +270,7 @@ CONFIGURATION 📝‼️
     background-color: var(--overlay) !important;
 }
 
-.sidebarList_c48ade {
+.sidebarList__5e434 {
     background-color: transparent !important;
     border: transparent !important;
 }
@@ -344,7 +344,7 @@ CONFIGURATION 📝‼️
     opacity: 1 !important;
 }
 
-.folderIcon__48112 {
+.folderHeader__48112 {
     color: var(--foam) !important;
 }
 /* Server header without banner */
@@ -648,11 +648,11 @@ path.unreadPillCapStroke__908e2 {
     border-radius: 15px !important;
 }
 
-.searchBar__97492 {
+.searchBar_c322aa {
     border-color: transparent !important;
 }
 
-.icon__97492 {
+.icon_c322aa {
     padding-right: 10px;
 }
 
@@ -672,7 +672,7 @@ path.unreadPillCapStroke__908e2 {
 }
 
 /* Pins popup */
-.messageGroupWrapper__45690 {
+.messageGroupWrapper_e8b59c {
     background-color: var(--overlay) !important;
 }
 
@@ -685,8 +685,8 @@ path.unreadPillCapStroke__908e2 {
     background-color: var(--surface);
 }
 
-.header__45690,
-.messagesPopoutWrap__45690 {
+.header_e8b59c,
+.messagesPopoutWrap_e8b59c {
     background-color: var(--surface) !important;
 }
 
@@ -726,21 +726,21 @@ path.unreadPillCapStroke__908e2 {
 
 
 /* Search Results */
-.searchHeader_f3b986,
-.scroller_a9e706 {
+.searchHeader_ae7890,
+.scroller_a98f3b {
     background-color: var(--surface) !important;
     border-color: var(--iris) !important;
 }
 
-.container__02a39 {
+.container__80bf8 {
     border-color: var(--iris) !important;
 }
 
-.searchResult__02a39 {
+.searchResult__80bf8 {
     background-color: var(--overlay) !important;
 }
 
-.item_b3f026.selected_b3f026 {
+.item_aa8da2.selected_aa8da2 {
     background-color: var(--base) !important;
 }
 
@@ -766,7 +766,7 @@ path.unreadPillCapStroke__908e2 {
 /* ---------------------------- User Area (Bottom Left) ---------------------------- */
 
 /* Main Color */
-.panels_c48ade {
+.panels__5e434 {
     background-color: var(--surface) !important;
 }
 
@@ -827,7 +827,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
 
 
 /* Screen Share */
-.panel__5dec7.activityPanel_c48ade {
+.panel__5dec7.activityPanel__5e434 {
     background-color: var(--surface) !important;
 }
 
@@ -858,7 +858,7 @@ button[aria-label="User Settings"] .lottieIcon__5eb9b svg path {
 
 /* User Popout Card */
 
-.body_af7fb7 {
+.body_ce8328 {
     background-color: var(--overlay) !important;
 }
 
@@ -870,8 +870,8 @@ button[aria-label="User Settings"] .lottieIcon__5eb9b svg path {
     background-color: var(--overlay) !important;
 }
 
-.outer_ab8609.biteSize_ab8609::before,
-.outer_ab8609.biteSize_ab8609::after {
+.outer_ab8609.user-profile-popout::before,
+.outer_ab8609.user-profile-popout::after {
     display: none;
 }
 
@@ -1173,7 +1173,7 @@ button[aria-label="User Settings"] .lottieIcon__5eb9b svg path {
     background-color: var(--surface) !important;
 }
 
-.top_b3f026 .item_b3f026.brand_b3f026 {
+.top_aa8da2 .item_aa8da2.brand_aa8da2 {
     background-color: transparent !important;
 }
 
@@ -1191,7 +1191,7 @@ button[aria-label="User Settings"] .lottieIcon__5eb9b svg path {
     background-color: var(--love) !important;
 }
 
-.message__89466 {
+.message_fd14e0 {
     background-color: var(--overlay) !important;
     border-radius: 15px !important;
 }
@@ -1258,13 +1258,13 @@ Credits:
 
 .visual-refresh {
     /* panel separation */
-    .guilds_c48ade
+    .guilds__5e434
     /* server list */
     ,
-    .sidebarList_c48ade
+    .sidebarList__5e434
     /* channel list (includes dm list) */
     ,
-    .panels_c48ade
+    .panels__5e434
     /* user panel */
     ,
     .chat_f75fb0>.subtitleContainer_f75fb0
@@ -1300,7 +1300,7 @@ Credits:
     .nowPlayingColumn__133bf
     /* active now */
     ,
-    .scroller_c880e8
+    .scroller__59141
     /* nitro page */
     ,
     .container_f391e3>.content_f75fb0
@@ -1312,7 +1312,7 @@ Credits:
     .outer_c0bea0.panel_c0bea0
     /* dm user panel */
     ,
-    .searchResultsWrap_a9e706
+    .searchResultsWrap_a98f3b
     /* search results */
     ,
     .container_f369db
@@ -1330,7 +1330,7 @@ Credits:
         backdrop-filter: var(--panel-backdrop-filter);
     }
 
-    .base_c48ade
+    .base__5e434
 
     /* base grid */
         {
@@ -1345,7 +1345,7 @@ Credits:
         gap: 0 var(--gap);
     }
 
-    .panels_c48ade
+    .panels__5e434
 
     /* user panel */
         {
@@ -1357,14 +1357,14 @@ Credits:
         max-width: calc(var(--custom-guild-sidebar-width) + var(--gap) + 4px);
     }
 
-    .sidebar_c48ade
+    .sidebar__5e434
 
     /* server list + channel list + user panel group */
         {
         margin: 0 0 var(--gap) var(--gap);
     }
 
-    .guilds_c48ade
+    .guilds__5e434
 
     /* server list */
         {
@@ -1392,7 +1392,7 @@ Credits:
         background: none;
     }
 
-    .sidebar_c48ade:after
+    .sidebar__5e434:after
 
     /* server list + channel list bottom shadow */
         {
@@ -1406,15 +1406,15 @@ Credits:
 
     /* friends page group outer */
     ,
-    .page_c48ade {
+    .page__5e434 {
         padding-bottom: var(--gap);
         padding-right: var(--gap);
         border: none !important;
         background: none;
     }
 
-    .page_c48ade>.chat_f75fb0,
-    .page_c48ade>.container__133bf {
+    .page__5e434>.chat_f75fb0,
+    .page__5e434>.container__133bf {
         padding: 0;
     }
 
@@ -1484,7 +1484,7 @@ Credits:
         background: transparent;
     }
 
-    .privateChannels__35e86
+    .privateChannels_e6b769
     /* dm list */
     ,
     .scroller__99e7c
@@ -1569,7 +1569,7 @@ Credits:
         min-width: 340px;
     }
 
-    .searchResultsWrap_a9e706
+    .searchResultsWrap_a98f3b
 
     /* search results */
         {
@@ -1601,7 +1601,7 @@ Credits:
         background: none;
     }
 
-    .chat_ee72fa::before
+    .chat_a44415::before
 
     /* vc chat shadow */
         {
@@ -1615,7 +1615,7 @@ Credits:
         background: none;
     }
 
-    .page_c48ade>.chatLayerWrapper__01ae2
+    .page__5e434>.chatLayerWrapper__01ae2
 
     /* forum/thread chat outer */
         {
@@ -1877,7 +1877,7 @@ Credits:
         .popoverReactionHoverBar_f84418
         /* message hover quick action bar */
         ,
-        .tooltip__382e7
+        .tooltip_c36707
 
         /* tooltips */
             {
@@ -1902,7 +1902,7 @@ Credits:
         .container__55c99
         /* search suggestions */
         ,
-        .messagesPopoutWrap__45690
+        .messagesPopoutWrap_e8b59c
         /* inbox */
         ,
         .popout__76f04
@@ -1933,7 +1933,7 @@ Credits:
 
 @container root style(--small-user-panel: on) {
     .visual-refresh {
-        .base_c48ade {
+        .base__5e434 {
             grid-template-areas:
                 'titleBar titleBar titleBar'
                 'guildsList notice notice'
@@ -2031,14 +2031,14 @@ Collapsible Search Bar
 }
 
 /* Search bar container */
-.searchBar__97492 {
+.searchBar_c322aa {
     position: sticky !important;
     background-color: transparent !important;
     border-radius: 100px;
 }
 
 /* Main search icon */
-.icon__97492 {
+.icon_c322aa {
     position: absolute !important;
     right: 0.1 !important;
     top: 50% !important;
@@ -2048,7 +2048,7 @@ Collapsible Search Bar
     margin-right: -8px !important;
 }
 
-.icon__97492 svg {
+.icon_c322aa svg {
     width: 18px !important;
     height: 19px !important;
 }
